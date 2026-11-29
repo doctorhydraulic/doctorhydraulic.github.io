@@ -23,8 +23,8 @@
     var d = document.createElement("div");
     d.className = "t-exp"; d.dataset.lang = key;
     d.innerHTML = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"></circle><path d="m8.5 14.2-1.5 7.3 5-2.8 5 2.8-1.5-7.3"></path></svg>' +
-      (key === "en" ? "<span><b>10+ years experience</b><small>In heavy-equipment parts</small></span>"
-                    : "<span><b>خبرة أكثر من ١٠ سنين</b><small>بقطع المعدات الثقيلة</small></span>");
+      (key === "en" ? "<span><b>Experience you can trust</b><small>In heavy-equipment parts</small></span>"
+                    : "<span><b>عندنا خبرة تثق فيها</b><small>بقطع المعدات الثقيلة</small></span>");
     w.insertBefore(d, w.firstChild);
   }
 
