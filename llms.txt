@@ -25,3 +25,74 @@
 ## للطلب / How to order
 أرسل رقم القطعة أو صورتها مع سيريال المعدة على واتساب 65888222.
 Send the part number or a photo plus the machine serial on WhatsApp +965 65888222.
+
+## صفحات القطع / Part pages
+- كل القطع: https://doctorhydraulic.github.io/p/
+- الطرمبة الرئيسية (Main hydraulic pump): https://doctorhydraulic.github.io/p/main-pump/
+- قطع غيار طرمبة هيدروليك — حفارة 320B و325B (Hydraulic pump parts — 320B / 325B excavator): https://doctorhydraulic.github.io/p/pump-parts-320b-325b/
+- مضخة الدوران (Swing pump): https://doctorhydraulic.github.io/p/swing-pump/
+- مضخة التبريد (Cooling pump): https://doctorhydraulic.github.io/p/cooling-pump/
+- مضخة البايلوت (Pilot pump): https://doctorhydraulic.github.io/p/pilot-pump/
+- ظفيرة البخاخات (Injector harness): https://doctorhydraulic.github.io/p/injector-harness/
+- ظفيرة الكمبيوتر (ECU harness): https://doctorhydraulic.github.io/p/ecu-harness/
+- ظفيرة الشاصي (Chassis harness): https://doctorhydraulic.github.io/p/chassis-harness/
+- ظفيرة يدة التحكم (Joystick harness): https://doctorhydraulic.github.io/p/joystick-harness/
+- ظفيرة مكينة C9 (C9 engine wiring harness): https://doctorhydraulic.github.io/p/c9-engine-harness/
+- ظفيرة أسفل الكبينة — حفارة 320C (Under-cab harness — 320C excavator): https://doctorhydraulic.github.io/p/cab-harness-320c/
+- ظفيرة أسفل الكبينة — حفارة 325D (Under-cab harness — 325D excavator): https://doctorhydraulic.github.io/p/cab-harness-325d/
+- ظفيرة أسفل الكبينة — حفارة 330D (Under-cab harness — 330D excavator): https://doctorhydraulic.github.io/p/cab-harness-330d/
+- ظفيرة أسفل الكبينة — حفارة 336D (Under-cab harness — 336D excavator): https://doctorhydraulic.github.io/p/cab-harness-336d/
+- ظفيرة مكينة — حفارة 330C (Engine harness — 330C excavator): https://doctorhydraulic.github.io/p/engine-harness-330c/
+- ظفيرة مكينة C13 (C13 engine wiring harness): https://doctorhydraulic.github.io/p/c13-engine-harness/
+- ظفيرة مكينة — حفارة 322C (Engine harness — 322C excavator): https://doctorhydraulic.github.io/p/engine-harness-322c/
+- ظفيرة فحص كمبيوترات مكائن كاتربلر (تستر) (CAT engine ECM tester harness): https://doctorhydraulic.github.io/p/ecm-tester-harness/
+- ظفيرة الكبينة والشاصي — حفارة 322C و325C و330C (Cab & chassis harness — 322C / 325C / 330C excavator): https://doctorhydraulic.github.io/p/cab-chassis-harness-c/
+- ظفيرة مكينة C6.4 — حفارة 320D و323D (C6.4 engine harness — 320D / 323D excavator): https://doctorhydraulic.github.io/p/c64-engine-harness/
+- ظفيرة الجويستك اليمين — كبينة حفارة 320C (Right joystick cab harness — 320C excavator): https://doctorhydraulic.github.io/p/joystick-harness-r-320c/
+- ظفيرة الجويستك اليسار — حفارة 320C (Left joystick harness — 320C excavator): https://doctorhydraulic.github.io/p/joystick-harness-l-320c/
+- ظفيرة مكينة — لودر 950H (Engine harness — 950H wheel loader): https://doctorhydraulic.github.io/p/engine-harness-950h/
+- ظفيرة مكينة — لودر 950H و962H وIT62H (Engine harness — 950H / 962H / IT62H wheel loader): https://doctorhydraulic.github.io/p/engine-harness-950h-962h/
+- ظفيرة أسفل الكبينة — لودر 950H و972H (Under-cab harness — 950H / 972H wheel loader): https://doctorhydraulic.github.io/p/cab-harness-950h-972h/
+- ظفيرة مكينة C9 — حفارة 330D و336D (C9 engine harness — 330D / 336D excavator): https://doctorhydraulic.github.io/p/c9-harness-330d-336d/
+- يدة تحكم (جويستك) — كاتربلر 950H و950K و953D و963D و973D (Control handle (joystick) — CAT 950H / 950K / 953D / 963D / 973D): https://doctorhydraulic.github.io/p/loader-joystick-950h/
+- ظفيرة البخاخات C9 — حفارة 330C و330D و336D (C9 fuel injector harness — 330C / 330D / 336D excavator): https://doctorhydraulic.github.io/p/injector-harness-c9/
+- كمبيوتر المكينة (Engine ECU): https://doctorhydraulic.github.io/p/engine-ecu/
+- كمبيوتر مكينة — حفارة 330D (Engine ECU — 330D excavator): https://doctorhydraulic.github.io/p/engine-ecu-330d/
+- كمبيوتر مكينة — حفارة 325D (Engine ECU — 325D excavator): https://doctorhydraulic.github.io/p/engine-ecu-325d/
+- كمبيوتر مكينة — لودر 950H (Engine ECU — 950H wheel loader): https://doctorhydraulic.github.io/p/engine-ecu-950h/
+- كمبيوتر الجير (Transmission ECU): https://doctorhydraulic.github.io/p/transmission-ecu/
+- كمبيوتر الحركات (Implement / machine ECU): https://doctorhydraulic.github.io/p/implement-ecu/
+- جويستك (يدة) حفارة 320 (Joystick for 320 excavator): https://doctorhydraulic.github.io/p/joystick-320/
+- جويستك (يدة) حفارة 325 (Joystick for 325 excavator): https://doctorhydraulic.github.io/p/joystick-325/
+- جويستك (يدة) حفارة 330 (Joystick for 330 excavator): https://doctorhydraulic.github.io/p/joystick-330/
+- الظفيرة (Wiring harness): https://doctorhydraulic.github.io/p/loader-harness/
+- الكمبيوتر (ECU): https://doctorhydraulic.github.io/p/loader-ecu/
+- البخاخات (Injectors): https://doctorhydraulic.github.io/p/loader-injectors/
+- الشاصي (Chassis parts): https://doctorhydraulic.github.io/p/loader-chassis/
+- المكينة (Engine parts): https://doctorhydraulic.github.io/p/loader-engine/
+- الطرمبات (Pumps): https://doctorhydraulic.github.io/p/loader-pumps/
+- مضخات التبريد (Cooling pumps): https://doctorhydraulic.github.io/p/loader-cooling/
+- جويستك (يدة) لودر 950H و 966H (Joystick for 950H / 966H loader): https://doctorhydraulic.github.io/p/loader-joystick-950h-966h/
+- جويستك (يدة) لودر 950F و 966F (Joystick for 950F / 966F loader): https://doctorhydraulic.github.io/p/loader-joystick-950f-966f/
+- جويستك (يدة) لودر 950G و 966G (Joystick for 950G / 966G loader): https://doctorhydraulic.github.io/p/loader-joystick-950g-966g/
+- المسمار — فركاوة (Chisel — Furukawa): https://doctorhydraulic.github.io/p/furukawa-chisel/
+- البوش الداخلي — فركاوة (Inner bush — Furukawa): https://doctorhydraulic.github.io/p/furukawa-inner-bush/
+- البوش الخارجي — فركاوة (Outer bush — Furukawa): https://doctorhydraulic.github.io/p/furukawa-outer-bush/
+- سيل كت حراري عالي التحمل — فركاوة (High-temperature seal kit — Furukawa): https://doctorhydraulic.github.io/p/furukawa-seal-kit/
+- البستم — فركاوة (Piston — Furukawa): https://doctorhydraulic.github.io/p/furukawa-piston/
+- البراغي الطويلة — فركاوة (Through bolts — Furukawa): https://doctorhydraulic.github.io/p/furukawa-through-bolts/
+- البراغي الجانبية — فركاوة (Side bolts — Furukawa): https://doctorhydraulic.github.io/p/furukawa-side-bolts/
+- المسمار — تايغر (Chisel — Tiger): https://doctorhydraulic.github.io/p/tiger-chisel/
+- البوش الداخلي — تايغر (Inner bush — Tiger): https://doctorhydraulic.github.io/p/tiger-inner-bush/
+- البوش الخارجي — تايغر (Outer bush — Tiger): https://doctorhydraulic.github.io/p/tiger-outer-bush/
+- سيل كت حراري عالي التحمل — تايغر (High-temperature seal kit — Tiger): https://doctorhydraulic.github.io/p/tiger-seal-kit/
+- البستم — تايغر (Piston — Tiger): https://doctorhydraulic.github.io/p/tiger-piston/
+- البراغي الطويلة — تايغر (Through bolts — Tiger): https://doctorhydraulic.github.io/p/tiger-through-bolts/
+- البراغي الجانبية — تايغر (Side bolts — Tiger): https://doctorhydraulic.github.io/p/tiger-side-bolts/
+- المسمار — سوسان (Chisel — Soosan): https://doctorhydraulic.github.io/p/soosan-chisel/
+- البوش الداخلي — سوسان (Inner bush — Soosan): https://doctorhydraulic.github.io/p/soosan-inner-bush/
+- البوش الخارجي — سوسان (Outer bush — Soosan): https://doctorhydraulic.github.io/p/soosan-outer-bush/
+- سيل كت حراري عالي التحمل — سوسان (High-temperature seal kit — Soosan): https://doctorhydraulic.github.io/p/soosan-seal-kit/
+- البستم — سوسان (Piston — Soosan): https://doctorhydraulic.github.io/p/soosan-piston/
+- البراغي الطويلة — سوسان (Through bolts — Soosan): https://doctorhydraulic.github.io/p/soosan-through-bolts/
+- البراغي الجانبية — سوسان (Side bolts — Soosan): https://doctorhydraulic.github.io/p/soosan-side-bolts/
