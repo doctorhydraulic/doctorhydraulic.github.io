@@ -39,7 +39,7 @@
     var s = document.createElement("span");
     s.className = "foot-extra"; s.dataset.lang = key;
     s.innerHTML = '<a href="https://wa.me/96565888222" target="_blank" rel="noopener" dir="ltr">WhatsApp +965 6588 8222</a> · ' +
-      '<a href="https://maps.app.goo.gl/Z3EMKijjHS32cFyWA" target="_blank" rel="noopener">' + (key === "en" ? "Shop location" : "موقع المحل") + "</a>";
+      '<a href="https://maps.app.goo.gl/UixEkFgSPzCLW5NY6?g_st=ac" target="_blank" rel="noopener">' + (key === "en" ? "Shop location" : "موقع المحل") + "</a>";
     f.appendChild(s);
   }
 
